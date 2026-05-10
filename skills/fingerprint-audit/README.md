@@ -1,8 +1,9 @@
-# AI tells review
+# Fingerprint audit
 
-A second-pass checker that flags AI writing tells in a draft and
-produces a clean rewrite. Catches the vocabulary, structure,
-tone, and punctuation patterns that read as machine-written.
+A second-pass checker that reviews a draft for the surface
+fingerprints of LLM-generated text and produces a clean rewrite.
+Catches the vocabulary, structural, tone, and punctuation
+patterns that read as machine-written.
 
 The skill itself is in [SKILL.md](./SKILL.md).
 
@@ -22,18 +23,18 @@ ask it to audit or rewrite a draft.
 If you use Claude Code in your terminal, save the file as:
 
 ```
-~/.claude/skills/ai-tells/SKILL.md
+~/.claude/skills/fingerprint-audit/SKILL.md
 ```
 
 The skill auto-invokes when you ask Claude Code to humanise a
-draft, edit for AI tells, or remove the machine smell. You can
-also call it explicitly.
+draft, run a fingerprint audit, or remove the machine smell. You
+can also call it explicitly.
 
 To pull the latest version directly:
 
 ```
-mkdir -p ~/.claude/skills/ai-tells
-curl -o ~/.claude/skills/ai-tells/SKILL.md https://raw.githubusercontent.com/putaitowork/toolkit/main/skills/ai-tells/SKILL.md
+mkdir -p ~/.claude/skills/fingerprint-audit
+curl -o ~/.claude/skills/fingerprint-audit/SKILL.md https://raw.githubusercontent.com/putaitowork/toolkit/main/skills/fingerprint-audit/SKILL.md
 ```
 
 ### 3. System prompt slot
@@ -50,19 +51,19 @@ The catalogue refreshes every quarter as language-model verbal
 habits shift. Refresh by re-pulling SKILL.md, or pin to a
 release tag if you prefer stable.
 
-Tags follow `ai-tells-YYYY-MM` (e.g., `ai-tells-2026-05`). See
-the [CHANGELOG](../../CHANGELOG.md) for what changed in each
-revision.
+Tags follow `fingerprint-audit-YYYY-MM` (e.g.,
+`fingerprint-audit-2026-05`). See the
+[CHANGELOG](../../CHANGELOG.md) for what changed in each revision.
 
 ## Use
 
 Once installed, ask the model to audit or rewrite. The skill
 handles the rest. Examples:
 
-- "Audit this draft for AI tells. Density score, no rewrite."
+- "Audit this draft for fingerprints. Density score, no rewrite."
 - "Audit and rewrite the draft below. Keep my voice."
-- "Read this and tell me if the tell density is heavy enough to
-  redo from scratch."
+- "Run a fingerprint audit on this and tell me if the density is
+  heavy enough to redo from scratch."
 
 The catalogue is descriptive, not opinionated. Calibration about
 when to apply the review (anything attributable to you and read

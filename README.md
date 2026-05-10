@@ -22,10 +22,10 @@ workflows/      Recipe-style guides
 
 ## Skills
 
-- **[ai-tells](./skills/ai-tells/)**. Reviews a draft for the
-  surface fingerprints of LLM-generated text and produces a clean
-  rewrite. Catches the vocabulary, structural, tone, and
-  punctuation patterns that read as machine-written.
+- **[fingerprint-audit](./skills/fingerprint-audit/)**. Reviews a
+  draft for the surface fingerprints of LLM-generated text and
+  produces a clean rewrite. Catches the vocabulary, structural,
+  tone, and punctuation patterns that read as machine-written.
 
 More skills as the toolkit grows.
 

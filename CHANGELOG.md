@@ -1,9 +1,9 @@
 # Changelog
 
 Quarterly refresh log. Each artifact is tagged independently
-(e.g., `ai-tells-2026-05`).
+(e.g., `fingerprint-audit-2026-05`).
 
-## ai-tells
+## fingerprint-audit
 
 ### 2026-05 (initial release)
 
