@@ -33,7 +33,7 @@ To pull the latest version directly:
 
 ```
 mkdir -p ~/.claude/skills/ai-tells
-curl -o ~/.claude/skills/ai-tells/SKILL.md https://raw.githubusercontent.com/Leadforwd/putaitowork-toolkit/main/skills/ai-tells/SKILL.md
+curl -o ~/.claude/skills/ai-tells/SKILL.md https://raw.githubusercontent.com/putaitowork/toolkit/main/skills/ai-tells/SKILL.md
 ```
 
 ### 3. System prompt slot

@@ -1,6 +1,6 @@
 ---
 name: ai-tells-review
-description: Reviews a draft for the surface fingerprints of LLM-generated text and produces a clean rewrite. Catches the vocabulary, structural, tone, and punctuation patterns that read as machine-written. Use when checking work before it goes to a customer, board, or anywhere with your name on it. Trigger phrases include "humanise this draft", "does this sound like ChatGPT", "edit for AI tells", "make this less AI", "is this AI-y", "remove the machine smell".
+description: Reviews a draft for the surface fingerprints of LLM-generated text and produces a clean rewrite. Catches vocabulary fingerprints (delve, leverage, robust, tapestry, multifaceted, navigate, foster), structural fingerprints (negative parallelism like "It's not X, it's Y", bullet-everything, Title Case headings, adjective triads), tone fingerprints ("Great question", "I'd be happy to help", "In conclusion"), and punctuation fingerprints (em-dash overuse, knowledge-cutoff disclaimers). Use when checking work before it goes to a customer, board, or anywhere with your name on it. Trigger phrases include "humanise this draft", "humanize this", "does this sound like ChatGPT", "make this less AI", "edit this draft", "edit this for AI tells", "remove the AI smell", "remove the machine smell", "is this AI-y", "does this read AI", "make this read more human", "polish this draft", "sanity-check this writing", "review this for AI tells", "audit this draft", "is this draft too AI".
 ---
 
 # AI tells review
