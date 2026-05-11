@@ -22,7 +22,7 @@ workflows/      Recipe-style guides
 
 ## Skills
 
-- **[fingerprint-audit](./skills/fingerprint-audit/)**. Reviews a
+- **[ai-copy-fingerprint-audit](./skills/ai-copy-fingerprint-audit/)**. Reviews a
   draft for the surface fingerprints of LLM-generated text and
   produces a clean rewrite. Catches the vocabulary, structural,
   tone, and punctuation patterns that read as machine-written.
